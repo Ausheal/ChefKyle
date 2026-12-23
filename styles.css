@@ -1,0 +1,184 @@
+﻿
+body {
+    background-image: linear-gradient( 90deg, rgba(230, 230, 230, 0.15) 0%, rgba(230, 230, 230, 0.65) 15%, 
+    rgba(230, 230, 230, 0.65) 85%, rgba(230, 230, 230, 0.15) 100% ), 
+        linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),url('photos/Food_back.png'), url('photos/cuttingboard.jpeg');
+    background-repeat: no-repeat,no-repeat,no-repeat;
+    background-size: cover, 105% 115%, cover;
+    background-position: center, center, center;
+    background-attachment: fixed, fixed, fixed;
+    margin-left: 150px;
+    margin-right: 150px;
+    font-size: large;
+}
+
+@media (max-width: 600px) {
+    .media-container {
+        flex-direction: column; /* Stacks items vertically on small screens */
+    }
+    .article-row {
+        flex-direction: column-reverse;
+        align-items: stretch;
+    }
+    .chef-image {
+        max-width: 100%; /* Allows image to take full width on mobile */
+    }
+    .chef-wide-image {
+        max-width: 100%; /* Allows image to take full width on mobile */
+    }
+}
+.media-container {
+    display: flex;
+    gap: 10px;
+    flex-direction: column;
+}
+.article-row {
+    display: flex;
+    flex-direction: row;
+    align-items: center; /* Vertically centers text with the image */
+    gap: 1%;
+}
+
+.text-panel {
+    flex: 3; /* or a fixed/max width like ; */
+}
+
+.photo-panel {
+    flex: 1;
+
+}
+.chef-image {
+    max-width: 100%; /* Limits image size */
+    height: auto; /* Maintains aspect ratio */
+    float: right;
+    margin-left: 3%; /* Space between text on the left and image on the right */
+    margin-right: 50%; 
+    margin-bottom: 5%;
+    margin-top:5%;
+}
+.chef-wide-image {
+    max-width: 100%; /* Limits image size */
+    width: auto; /* Maintains aspect ratio */
+    float: right; /* Pushes image right, text flows to the left */
+    margin-right: 7%; /* Prevents text from touching the image */
+}
+.chef-tall-image {
+    max-height: 100%; /* Limits image size */
+    width: auto; /* Maintains aspect ratio */
+    margin-right: 7%; /* Prevents text from touching the image */
+}
+
+h1 {
+    color: black;
+    font-size: 3rem;
+}
+h2 {
+    color: black;
+    width: 75%;
+    font-size: 2rem;
+}
+h3 {
+    color: black;
+    font-size: 1.7rem;
+}
+h4 {
+    color: black;
+    width: 75%;
+    font-size: 1.4rem;
+}
+p {
+    color: black;
+    width: 80%;
+    font-size: 1.4rem;
+}
+ul {
+    color: black;
+    width: 75%;
+    font-size: 1.4rem;
+}
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.2rem 5%;
+    background: rgba(30, 41, 59, 0.7); /* Translucent dark slate */
+    backdrop-filter: blur(5px); /* Smooth frosted glass effect */
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+.nav-links {
+    list-style: none; /* Removes bullets */
+    display: flex; /* Forces items horizontally */
+    gap: 2rem; /* Even spacing between links */
+}
+
+    /* Link Aesthetics */
+    .nav-links a {
+        text-decoration: none;
+        color: #94a3b8;
+        font-size: 1.3rem;
+        font-weight: 500;
+        padding: 0.5rem 0;
+        position: relative;
+        transition: color 0.3s ease;
+    }
+
+        /* Hover and Active State Color */
+        .nav-links a:hover,
+        .nav-links a.active {
+            color: #38bdf8;
+        }
+
+        /* Cool Sliding Underline Effect */
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: 0;
+            left: 0;
+            background-color: #38bdf8;
+            transition: width 0.3s ease;
+        }
+
+        .nav-links a:hover::after,
+        .nav-links a.active::after {
+            width: 100%;
+        }
+
+video {
+    width: 100%; /* Scale down smoothly on smaller screens */
+    max-width: 50%; /* Set your absolute maximum width cap */
+    height: auto; /* Maintain original aspect ratio without distortion */
+    float: right; /* Pushes video to the right */
+    margin-right: 15px; /* Prevents text from touching the image */
+}
+
+
+.video-container::after {
+
+    content: "";
+    display: table;
+    clear: both;
+    flex-direction: column; /* Stacks items vertically on small screens */
+}
+
+.video-controls {
+    width: 50%; /* Limits image size */
+    height: auto; /* Maintains aspect ratio */
+    float: right; /* Pushes image right, text flows to the left */
+    margin-right: 15px; /* Prevents text from touching the image */
+    display: flex;
+    background: rgba(0, 0, 0, 0.5);
+    padding: 10px;
+}
+
+.play-btn {
+    background: #fff;
+    border: none;
+    cursor: pointer;
+}
+
+
