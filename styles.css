@@ -47,6 +47,25 @@ body {
     flex: 1;
 
 }
+
+.feature-text-panel {
+    z-index: 2;
+    position: absolute;
+    width: 50%;
+    
+}
+.feature-container {
+    background-color: rgba(0, 0, 0, 0.75);
+    background-image: linear-gradient( 90deg, black 0%, rgba(0, 0, 0, 0.9) 50%, rgba(0, 0, 0, 0.85) 55%, rgba(0, 0, 0, 0.25) 100% ), url('photos/Chef_1.png');
+    background-size: cover,50%;
+    background-position: center,right;
+    background-repeat: no-repeat,no-repeat;
+    opacity: 0.80,0.75;
+    min-height: 500px;
+    color: white;
+    padding: 60px;
+}
+
 .chef-image {
     max-width: 100%; /* Limits image size */
     height: auto; /* Maintains aspect ratio */
@@ -56,6 +75,17 @@ body {
     margin-bottom: 5%;
     margin-top:5%;
 }
+/*.chef-port-image {
+    z-index: 1;
+    position: relative;
+    max-width: 35%;*/ /* Limits image size */
+    /*height: auto;*/ /* Maintains aspect ratio */
+    /*float: right;
+    margin-left: 50%;*/ /* Space between text on the left and image on the right */
+    /*margin-right: 5%;
+    margin-bottom: 5%;
+    margin-top: 5%;
+}*/
 .chef-wide-image {
     max-width: 100%; /* Limits image size */
     width: auto; /* Maintains aspect ratio */
@@ -69,7 +99,7 @@ body {
 }
 
 h1 {
-    color: black;
+    color: white;
     font-size: 3rem;
 }
 h2 {
@@ -78,7 +108,7 @@ h2 {
     font-size: 2rem;
 }
 h3 {
-    color: black;
+    color: white;
     font-size: 1.7rem;
 }
 h4 {
@@ -88,6 +118,11 @@ h4 {
 }
 p {
     color: black;
+    width: 80%;
+    font-size: 1.4rem;
+}
+p1 {
+    color: white;
     width: 80%;
     font-size: 1.4rem;
 }
